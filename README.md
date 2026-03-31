@@ -11,7 +11,7 @@ Approach
 - Predicted, computed error, and iteratively updated weight and bias
  Result
 The final learned equation:
-price = 150.00 * x + 60000.00
+price = 184.88 x sqft + 1.64
 The loss value decreases smoothly from a high value to zero.
 This indicates proper learning.
  What I Learned
